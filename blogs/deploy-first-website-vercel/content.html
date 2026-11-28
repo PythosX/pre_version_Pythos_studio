@@ -1,0 +1,50 @@
+<p>Website bana li? HTML, CSS aur JavaScript ready hai? Lekin abhi tak sirf tumhare laptop ke folder mein hai? Bhai, warna itni mehnat ka fayda sirf tumhare <code>index.html</code> ko pata chalega. 😭</p>
+<p>Is guide mein hum seekhenge ki GitHub par uploaded website ko Vercel par <strong>bina terminal commands</strong> ke kaise deploy karein.</p>
+<h2>What is Vercel? Website ka online ghar 🏠</h2>
+<p>Vercel ek platform hai jo tumhare code ko internet par host aur deploy karta hai.</p>
+<ul><li><strong>HTML</strong> = structure</li><li><strong>CSS</strong> = design</li><li><strong>JavaScript</strong> = behaviour</li><li><strong>GitHub</strong> = code ka online storage</li><li><strong>Vercel</strong> = website ko live karne ka platform</li></ul>
+<p>Tumhari site kuch aise URL par live hogi: <code>your-project.vercel.app</code>.</p>
+<h2>What is GitHub?</h2>
+<p>GitHub tumhara code online store karta hai aur har change ki history rakhta hai. Naya? Pehle <a href="article.html?slug=github-for-beginners">GitHub for Beginners</a> padho.</p>
+<h2>Website file structure</h2>
+<p>Deployment se pehle apna folder check karo. <code>index.html</code> sabse important hai — wo na mile toh 404 aata hai. Party ka invitation bheja, venue hi nahi mila. 😅</p>
+<pre><code>my-website/
+├── index.html
+├── about.html
+├── css/style.css
+├── js/script.js
+└── images/hero.png</code></pre>
+<p>File names ka capitalization match karo: <code>Style.css</code> aur <code>style.css</code> alag maane ja sakte hain.</p>
+<h2>Step 1: Create your Vercel account</h2>
+<ol><li><a href="https://vercel.com/" rel="noopener" target="_blank">vercel.com</a> kholo.</li><li>Sign Up par click karo.</li><li>GitHub ke through continue karo.</li><li>Permissions review karke dashboard open hone ka wait karo.</li></ol>
+<h2>Step 2: Import your GitHub repository</h2>
+<ol><li>Dashboard mein <strong>Add New… → Project</strong> chuno.</li><li>Apni repository dhundo. Na dikhe toh GitHub settings mein Vercel ko access do.</li><li><strong>Import</strong> par click karo.</li></ol>
+<h2>Step 3: Project configuration</h2>
+<table><thead><tr><th>Setting</th><th>Plain HTML/CSS/JS</th></tr></thead><tbody>
+<tr><td>Project Name</td><td>e.g. <code>my-first-website</code></td></tr>
+<tr><td>Framework Preset</td><td>Other</td></tr>
+<tr><td>Root Directory</td><td>Folder jahan <code>index.html</code> hai</td></tr>
+<tr><td>Build Command</td><td>Blank</td></tr>
+<tr><td>Output Directory</td><td>Blank / <code>.</code> (ya <code>public</code>)</td></tr></tbody></table>
+<blockquote>Vite jaise frameworks mein build command usually <code>npm run build</code> aur output <code>dist</code> hota hai. Defaults ko bina samjhe change mat karna.</blockquote>
+<h2>Step 4: Deploy 🎉</h2>
+<p><strong>Deploy</strong> dabao. Sab sahi hai toh tumhe live URL milega, jaise <code>https://my-first-website.vercel.app</code>. Test karo: homepage, images, CSS, buttons, mobile layout, aur doosre pages.</p>
+<h2>Automatic deployments</h2>
+<ol><li>Code edit karo.</li><li>GitHub par commit aur push karo.</li><li>Vercel khud deployment start karega.</li><li>Live site update ho jaayegi.</li></ol>
+<p>Developer ka kaam code likhna hai, deploy button ko emotional support dena nahi. 😄</p>
+<h2>Preview deployments</h2>
+<p>Alag branch par changes karo — Vercel us branch ke liye preview URL banata hai. Production ko disturb kiye bina design aur bugs test karo, phir merge karo.</p>
+<h2>Common errors and solutions</h2>
+<h3>404: Page not found</h3><p>Root Directory sahi chuno aur check karo <code>index.html</code> sahi jagah hai.</p>
+<h3>Build failed</h3><p>Deployments mein failed deployment kholo, Build Logs padho, aur missing package ya galat command dhundo.</p>
+<h3>CSS ya images missing</h3><p>Path exact match hona chahiye:</p>
+<pre><code>&lt;link rel="stylesheet" href="css/style.css"&gt;
+&lt;img src="images/hero.png" alt="Hero"&gt;</code></pre>
+<h3>Changes live nahi dikh rahe</h3><p>Check karo commit sahi branch par gaya, deployment successful hai, phir hard refresh karo.</p>
+<h3>Homepage chalta hai, doosra page 404</h3><p>Static site mein <code>about.html</code> jaisi file sahi location par honi chahiye. SPA routers ko extra routing config chahiye.</p>
+<h2>Custom domain setup</h2>
+<p>Project ke <strong>Settings → Domains</strong> mein domain add karo, Vercel ke diye DNS records registrar mein set karo. Propagation mein time lag sakta hai; SSL Vercel automatically deta hai. Pehle <code>.vercel.app</code> URL test karo, phir domain jodo.</p>
+<h2>Final checklist ✅</h2>
+<ul><li>GitHub repository ready</li><li>Correct <code>index.html</code></li><li>CSS, JS, image paths checked</li><li>Framework preset, root directory, build settings sahi</li><li>Deployment successful</li><li>Live URL aur mobile layout tested</li><li>All links tested</li></ul>
+<p>Keep building. Keep learning. <strong>Pythos Studio — Technology, made understandable.</strong></p>
+<p>Official docs: <a href="https://vercel.com/docs/git" rel="noopener" target="_blank">Git deployment</a>, <a href="https://vercel.com/docs/deployments" rel="noopener" target="_blank">Deployments</a>.</p>

@@ -1,0 +1,17 @@
+{
+  "title": "GitHub for Beginners: Your Code’s Online Home",
+  "slug": "github-for-beginners",
+  "description": "What GitHub is, why you need it, and how to upload your first project.",
+  "category": "Tutorials",
+  "tags": [
+    "GitHub",
+    "Git",
+    "Beginners"
+  ],
+  "coverImage": "images/cover.svg",
+  "author": "Pythos Studio",
+  "publishedDate": "2026-11-20",
+  "readingTime": 4,
+  "featured": false,
+  "language": "Hinglish"
+}

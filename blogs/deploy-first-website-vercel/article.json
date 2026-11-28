@@ -1,0 +1,17 @@
+{
+  "title": "How to Deploy Your First Website on Vercel",
+  "slug": "deploy-first-website-vercel",
+  "description": "GitHub se live website tak — bina terminal ke! A beginner-friendly Hinglish guide to deploying your first website.",
+  "category": "Web Development",
+  "tags": [
+    "Vercel",
+    "GitHub",
+    "Deployment"
+  ],
+  "coverImage": "images/cover.svg",
+  "author": "Pythos Studio",
+  "publishedDate": "2026-11-28",
+  "readingTime": 8,
+  "featured": true,
+  "language": "Hinglish"
+}

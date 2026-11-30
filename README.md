@@ -1,6 +1,9 @@
-# this is Pre Release of Pythos Studio
+# This is Pre Release of Pythos Studio
 
-Static site (HTML/CSS/vanilla JS). No build step, no backend. Deploys straight to Vercel (Framework Preset: **Other**, build command blank).
+# Technical Blog Studio
+
+Static site (HTML/CSS/vanilla JS).
+No build step, no backend. Deploys straight to Vercel (Framework Preset: **Other**, build command blank).
 
 ## Run locally
 The site loads JSON with `fetch`, so open it through a server, not by double-clicking:

@@ -1,4 +1,4 @@
-# Pythos Studio
+# this is Pre Release of Pythos Studio
 
 Static site (HTML/CSS/vanilla JS). No build step, no backend. Deploys straight to Vercel (Framework Preset: **Other**, build command blank).
 
